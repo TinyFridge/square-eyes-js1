@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Square Eyes is an online movie store. Find classics and new favourites, and watch them right away."
+    />
+    <title>Home | Square Eyes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/index.html">
+        <img src="/images/logo.png" alt="Square Eyes home" class="logo" />
+      </a>
+      <a href="/checkout.html" class="cart-link">
+        <img src="/images/shopping-bag.jpg" alt="Shopping bag" />
+      </a>
+      <nav aria-label="Main">
+        <ul class="main-nav">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/movies.html">Movies</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <h1>Featured movies</h1>
+      <p id="loading">Loading movies ...</p>
+      <p id="error-message" class="error-message" aria-live="polite"></p>
+      <div id="movie-list" class="movie-grid"></div>
+      <a href="/movies.html" class="button">See all movies</a>
+    </main>
+    <footer class="site-footer">
+      <div>
+        <h2>Follow our socials!</h2>
+        <ul class="socials">
+          <li>
+            <img src="/images/twitter.jpg" alt="Twitter" />
+          </li>
+          <li>
+            <img src="/images/facebook.png" alt="Facebook" />
+          </li>
+          <li>
+            <img src="/images/instagram.png" alt="Instagram" />
+          </li>
+          <li>
+            <img src="/images/reddit.png" alt="Reddit" />
+          </li>
+          <li>
+            <img src="/images/tiktok.png" alt="TikTok" />
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li>Support</li>
+          <li>Suggest a feature</li>
+          <li>Manage cookies</li>
+          <li>Terms of service</li>
+        </ul>
+      </div>
+      <div>
+        <h2>More</h2>
+        <ul>
+          <li>Affiliates</li>
+          <li>Ambassadors</li>
+          <li>Community guidelines</li>
+        </ul>
+      </div>
+    </footer>
+    <script type="module" src="/js/home.js"></script>
+  </body>
+</html>
