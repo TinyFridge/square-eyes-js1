@@ -214,3 +214,40 @@ h1 {
 .socials img {
   width: 32px;
 }
+
+.movie-card {
+  display: block;
+  padding-bottom: 1rem;
+  background-color: var(--color-card);
+  border-radius: 4px;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.movie-card:hover {
+  filter: brightness(0.8);
+}
+
+.movie-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.movie-card h2 {
+  margin: 0.75rem 1rem 0.25rem;
+  font-size: 1.1rem;
+}
+
+.movie-card p {
+  margin: 0 1rem;
+}
+
+.price {
+  font-weight: 800;
+}
+
+.sale {
+  color: var(--color-accent);
+  font-weight: 600;
+}
