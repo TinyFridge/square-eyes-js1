@@ -4,7 +4,8 @@ Online movie store made for the JavaScript 1 course assignment at Noroff. The mo
 
 ## Links
 
-- Live site: (comes later)
+- Live site: https://square-eyes-tinyfridge.netlify.app/
+- Repo: https://github.com/TinyFridge/square-eyes-js1
 - API: https://v2.api.noroff.dev/square-eyes
 
 ## Run locally
